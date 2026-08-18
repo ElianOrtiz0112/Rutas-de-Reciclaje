@@ -1,0 +1,162 @@
+/* Estilos del SIG de rutas de reciclaje — Riohacha */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #0f766e;
+    color: white;
+    padding: 0.75rem 1.5rem;
+}
+
+header h1 {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    opacity: 0.85;
+    margin-top: 0.15rem;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+}
+
+#panel {
+    width: 280px;
+    background: white;
+    border-right: 1px solid #e2e8f0;
+    padding: 1rem;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+#panel section {
+    margin-bottom: 1.25rem;
+}
+
+#panel h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+#map {
+    flex: 1;
+    min-height: 0;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 0.6rem 1rem;
+    background: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.btn-primary:hover {
+    background: #0d9488;
+}
+
+.btn-primary:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#metricas dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.35rem 0.75rem;
+    font-size: 0.9rem;
+}
+
+#metricas dt {
+    color: #64748b;
+}
+
+#metricas dd {
+    font-weight: 600;
+    text-align: right;
+}
+
+.hidden {
+    display: none;
+}
+
+#leyenda ul {
+    list-style: none;
+    font-size: 0.85rem;
+}
+
+#leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.depot {
+    background: #dc2626;
+}
+
+.dot.punto {
+    background: #16a34a;
+}
+
+.line.optimizada {
+    width: 24px;
+    height: 3px;
+    background: #2563eb;
+    display: inline-block;
+}
+
+/* Marcadores personalizados en el mapa */
+.marker-depot,
+.marker-punto {
+    background: #dc2626;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.marker-punto {
+    background: #16a34a;
+}
+
+.marker-label {
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+}

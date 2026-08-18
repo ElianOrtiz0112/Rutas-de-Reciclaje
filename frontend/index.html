@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIG Rutas Reciclaje — Riohacha</title>
+
+    <!-- Leaflet: biblioteca de mapas interactivos (open source) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>SIG — Optimización de Rutas de Reciclaje</h1>
+        <p class="subtitle">Riohacha, La Guajira · Práctica de Grado · Ingeniería de Sistemas</p>
+    </header>
+
+    <main>
+        <!-- Panel lateral con controles y métricas -->
+        <aside id="panel">
+            <section>
+                <h2>Puntos de recolección</h2>
+                <p id="contador-puntos">Cargando...</p>
+                <button id="btn-optimizar" class="btn-primary">Calcular ruta óptima</button>
+            </section>
+
+            <section id="metricas" class="hidden">
+                <h2>Resultado</h2>
+                <dl>
+                    <dt>Distancia total</dt>
+                    <dd id="metrica-distancia">—</dd>
+                    <dt>Tiempo estimado</dt>
+                    <dd id="metrica-tiempo">—</dd>
+                    <dt>Puntos cubiertos</dt>
+                    <dd id="metrica-puntos">—</dd>
+                </dl>
+            </section>
+
+            <section id="leyenda">
+                <h2>Leyenda</h2>
+                <ul>
+                    <li><span class="dot depot"></span> Depósito (inicio/fin)</li>
+                    <li><span class="dot punto"></span> Punto de recolección</li>
+                    <li><span class="line optimizada"></span> Ruta optimizada</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Contenedor del mapa Leaflet -->
+        <div id="map"></div>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/js/map.js"></script>
+</body>
+</html>

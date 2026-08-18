@@ -1,0 +1,19 @@
+# Servidor web REST
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Optimización combinatoria (VRP/TSP)
+ortools>=9.9.3963
+
+# Grafos y heurísticas alternativas (problemas pequeños)
+networkx>=3.2
+
+# Base de datos PostgreSQL + PostGIS
+psycopg2-binary>=2.9.9
+
+# Utilidades geoespaciales (opcional para análisis futuro)
+geopandas>=0.14.0
+shapely>=2.0.0
+
+# Variables de entorno
+python-dotenv>=1.0.0
